@@ -1,0 +1,61 @@
+body {
+  font-family: 'Poppins', system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+.orb {
+  position: fixed;
+  width: 28rem;
+  height: 28rem;
+  border-radius: 9999px;
+  filter: blur(110px);
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+.orb-one {
+  top: -8rem;
+  left: -8rem;
+  background: #6366f1;
+}
+
+.orb-two {
+  right: -10rem;
+  bottom: -10rem;
+  background: #0ea5e9;
+}
+
+.tile {
+  min-width: 0;
+  border-radius: 0.75rem;
+  background: rgba(0, 0, 0, 0.25);
+  padding: 0.75rem 1rem;
+}
+
+.tile dt {
+  font-size: 0.75rem;
+  color: #94a3b8;
+}
+
+.tile dd {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.pulse-bar {
+  animation: pulse-bar 1.2s ease-in-out infinite;
+}
+
+@keyframes pulse-bar {
+  50% {
+    opacity: 0.35;
+  }
+}

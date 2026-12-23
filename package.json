@@ -1,0 +1,24 @@
+{
+  "name": "folder-vault",
+  "version": "1.0.0",
+  "description": "Upload folders, compress them under 1 MB and store them in MongoDB",
+  "main": "server.js",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "dependencies": {
+    "archiver": "^8.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.0",
+    "express": "^5.1.0",
+    "mongoose": "^9.13.6",
+    "multer": "^2.0.2",
+    "sharp": "^0.35.6"
+  }
+}
